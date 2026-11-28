@@ -1,0 +1,37 @@
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Credentials, Keys & Certificates (Never commit)
+*.pem
+*.key
+*.crt
+*.csr
+*.pfx
+*.p12
+.env
+.env.*
+secrets/
+*credentials*
+*password*
+
+# Raw Telemetry, Dumps & Large Binaries
+*.evtx
+*.pcap
+*.pcapng
+*.tar.gz
+*.zip
+*.ova
+*.vmdk
+*.vdi
+evidence/raw/
+logs/raw/
+
+# Temporary Files
+*.tmp
+*.bak
+*.log
