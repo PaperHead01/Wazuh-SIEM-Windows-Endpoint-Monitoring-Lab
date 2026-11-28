@@ -1,14 +1,5 @@
-# Wazuh-SIEM-Windows-Endpoint-Monitoring-Lab
-Building a Windows endpoint monitoring and threat detection lab using Wazuh SIEM, Ubuntu, and custom detection scenarios.
-<img width="754" height="429" alt="Screenshot 2026-11-28 at 8 00 27 PM" src="https://github.com/user-attachments/assets/a734c0fb-3a41-4334-ad9a-20dd54c5b1a4" />
 # Wazuh SIEM — Windows Endpoint Monitoring Lab
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Work%20in%20Progress-orange?style=for-the-badge](https://img.shields.io/badge/Project-Work%20in%20Progress-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/SIEM-Wazuh-00A67D?style=for-the-badge](https://img.shields.io/badge/SIEM-Wazuh-00A67D?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Endpoint-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Endpoint-Windows-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Server-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white](https://img.shields.io/badge/Server-Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)" />
-\</p>
+<img width="754" height="429" alt="Screenshot 2026-11-28 at 8 00 27 PM" src="https://github.com/user-attachments/assets/a734c0fb-3a41-4334-ad9a-20dd54c5b1a4" />
 
 A hands-on Security Operations home lab focused on centralized log collection, Windows endpoint monitoring, security event analysis, and file integrity monitoring using **Wazuh SIEM**.
 
